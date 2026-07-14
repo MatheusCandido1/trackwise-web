@@ -7,9 +7,9 @@ import Header from '@/Components/Layout/Header.vue'
 
 <template>
   <div class="layout">
-    <Sidebar/>
+    <Sidebar />
     <main>
-      <div class="content">
+      <div class="p-6 bg-white rounded-l-[20px] -ml-4 flex-1">
         <Header />
         <RouterView />
       </div>
@@ -22,16 +22,11 @@ import Header from '@/Components/Layout/Header.vue'
 .layout {
   display: flex;
   min-height: 100vh;
-  background: #f8fafc;
 }
 
 main {
   flex: 1;
   display: flex;
   flex-direction: column;
-}
-
-.content {
-  padding: 24px;
 }
 </style>

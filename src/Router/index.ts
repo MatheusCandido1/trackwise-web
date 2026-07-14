@@ -2,7 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 import AdminLayout from '@/Layout/AdminLayout.vue'
 
-import Home from '@/Views/Home.vue'
+import Home from '@/Views/Home/Home.vue'
 
 const routes = [
   {
